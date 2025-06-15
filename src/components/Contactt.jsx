@@ -1,0 +1,113 @@
+import React from "react";
+import { motion } from "framer-motion";
+import { FiGithub } from "react-icons/fi";
+import { FaTwitter } from "react-icons/fa";
+import { SlSocialLinkedin } from "react-icons/sl";
+
+const ContactFooter = () => {
+  return (
+    <footer className=" text-white py-16 px-6 sm:px-12 md:px-20">
+      <div className="max-w-7xl mx-auto flex flex-col md:flex-row md:justify-between md:items-center gap-10">
+        {/* Contact Info */}
+        <div className="flex flex-col space-y-10 text-zinc-300 max-w-md">
+          <motion.h2
+            initial={{ opacity: 0, x: -100 }}
+        whileInView={{ opacity: 1, x: 0 }}
+        transition={{  type: "spring",
+            stiffness: 100,
+            duration: 1.1,
+            delay: 0.3, }}
+            className="text-6xl font-extrabold ">
+            Get in Touch
+          </motion.h2>
+         
+          <div className="space-y-2 text-zinc-500">
+             <p className="text-gray-400 text-md leading-relaxed">
+            Have a project or just want to say hi? Send me a message or find me
+            on social media.
+          </p>
+            <p>
+              <span className="font-semibold text-zinc-400">Email:</span>{" "}
+              <a
+                href="mailto:your.email@example.com"
+                className=""
+              >
+                domain@example.com
+              </a>
+            </p>
+            <p>
+              <span className="font-semibold  text-zinc-400">Phone:</span>{" "}
+              <a href="tel:+1234567890" className="">
+                +91 78293xxxx
+              </a>
+            </p>
+            <p >
+              <span className="font-semibold  text-zinc-400 ">Location:</span> Your City, Country
+            </p>
+          </div>
+        </div>
+
+        {/* Contact Form */}
+        <motion.form
+            initial={{ opacity: 0, x: -100 }}
+        whileInView={{ opacity: 1, x: 0 }}
+        transition={{  type: "spring",
+            stiffness: 100,
+            duration: 1.1,
+            delay: 0.3, }}
+          className="flex flex-col w-full max-w-lg space-y-5 bg-transparent bg-opacity-30 rounded-2xl p-8 shadow-lg"
+          onSubmit={(e) => {
+            e.preventDefault();
+            alert("Thanks for reaching out! I'll get back to you soon.");
+          }}
+        >
+          <input
+            type="text"
+            placeholder="Your Name"
+            required
+            className="p-4 rounded-lg bg-transparent border border-violet-900 text-white placeholder-zinc-400 focus:outline-none focus:ring-1 focus:ring-purple-900"
+          />
+          <input
+            type="email"
+            placeholder="Your Email"
+            required
+            className="p-4 rounded-lg bg-transparent border border-violet-900 text-white placeholder-zinc-400 focus:outline-none focus:ring-1 focus:ring-purple-900"
+          />
+          <textarea
+            placeholder="Your Message"
+            required
+            rows={6}
+            className="p-4 rounded-lg bg-transparent border border-violet-800 text-white placeholder-zinc-400 resize-none focus:outline-none focus:ring-1 focus:ring-purple-900"
+          />
+          <motion.button
+            whileHover={{ scale: 1.05, boxShadow: "0 0 10px black" }}
+            whileTap={{ scale: 0.95 }}
+           
+            type="submit"
+            className="bg-gradient-to-r from-violet-900 via-purple-900 to-violet-900 text-zinc-200 font-bold rounded-lg py-4 shadow-sm hover:shadow-[0_0_0_rgba(0,0,0,)] transition"
+          >
+            Send Message
+          </motion.button>
+        </motion.form>
+      </div>
+
+      {/* Footer Bottom */}
+        <div className="mt-14 text-center text-zinc-500 text-sm select-none flex flex-col items-center gap-2">
+      <p>© {new Date().getFullYear()} Sudhanshu Yadav. All rights reserved.</p>
+      <div className="flex justify-center space-x-4 text-zinc-500 hover:text-purple-600 transition-colors duration-300">
+        <a href="https://twitter.com/yourprofile" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
+          <FaTwitter size={20} />
+        </a>
+        <a href="https://github.com/yourprofile" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <FiGithub size={20} />
+        </a>
+        <a href="https://linkedin.com/in/yourprofile" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <SlSocialLinkedin size={20} />
+        </a>
+      </div>
+    </div>
+    </footer>
+  );
+};
+
+export default ContactFooter;
