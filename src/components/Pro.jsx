@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useState } from "react";
 import { motion } from "framer-motion";
 
 const cardVariants = {
@@ -7,11 +7,11 @@ const cardVariants = {
     boxShadow: "0 4px 12px rgba(0, 0, 0, 0.25)",
   },
   hover: {
-    scale: 1.06,
+    scale: 1.04,
     boxShadow:
       "0px 20px 40px rgba(255, 0, 255, 0.3), 0px 8px 20px rgba(0, 0, 0, 0.4)",
     transition: {
-      duration: 0.5,
+      duration: 0.3,
       ease: "easeInOut",
     },
   },
@@ -19,44 +19,46 @@ const cardVariants = {
 
 const projects = [
   {
-    title: "Cynthia Ugwu ",
+    title: "Portfolio",
     description:
-      "Cynthia Ugwu   A modern portfolio website clone built with JavaScript ,gsap ,locomotive  and Framer Motion, featuring smooth animations, interactive transitions, and a high-end creative UI inspired by Cynthia Ugwus signature style.",
+      "Animated portfolio using React.js, Tailwind CSS, React Router DOM and Framer Motion. Fully responsive and interactive design.",
     image:
-      "https://imgs.search.brave.com/Ijl0yluN_7j7i7xUWU8q-eOWRjN5BPhIvDO78jrWw4Y/rs:fit:500:0:0:0/g:ce/aHR0cHM6Ly9jZG4u/cHJvZC53ZWJzaXRl/LWZpbGVzLmNvbS82/MzVhMmYyYzcxZWEz/MzBjMzNiMGI5MGIv/NjQ2OGYxOGE1NDQz/MzUwZmY1NDJmYzg3/X3d3dy5jeW50aGlh/dWd3dS5jb21fKERl/c2t0b3AlMjBTY3Jl/ZW5zaG90cykud2Vi/cA",
-    color: "from-zinc-800 ",
+      "https://media.istockphoto.com/id/1362469170/vector/back-view-of-the-young-man-working-on-computer-late-night-at-home-vector.jpg?s=612x612&w=0&k=20&c=erG8NDE5W21WRAKApCmvJBxYfMkxFywDbjZAYPAOzdw=",
+    color: "from-[#1f1f2f] via-[#2e2e40] to-[#0a0a1a]",
   },
   {
-    title: "Gemini ",
+    title: "Ochi.Design",
     description:
-      "Gemini AI  – Built using React.js and Framer Motion and Tailwind css this project replicates the clean UI of Gemini with smooth animations, responsive design, and a modern, minimal look..",
+      "Ochi Design clone using React.js, Framer Motion, and Locomotive Scroll. It includes stylish scroll animations and glassmorphic design.",
+    image:
+      "https://imgs.search.brave.com/KvrSnedCEb1QoyYHghkNA4StgVYGA6Y9a2gnY0rRH74/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9hc3Nl/dHMuYXd3d2FyZHMu/Y29tL2F3YXJkcy9n/YWxsZXJ5LzIwMjIv/MDkvb2NoaS1pbnRl/cmlvci1pbWFnZTAz/LmpwZw",
+    color: "from-zinc-800",
+  },
+  {
+    title: "Cynthia Ugwu",
+    description:
+      "A modern portfolio website clone built with JavaScript, GSAP, Locomotive, and Framer Motion. Features smooth animations, creative transitions, and a high-end UI inspired by Cynthia Ugwu's signature style.",
+    image:
+      "https://imgs.search.brave.com/Q4WhcYCP42qTbnD0tfH0rymquL7aqtte8wwKq4J9ltI/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jZG4u/cHJvZC53ZWJzaXRl/LWZpbGVzLmNvbS82/MzVhMmYyYzcxZWEz/MzBjMzNiMGI5MGIv/NjQ2OGYxOGE1NDQz/MzUwZmY1NDJmYzg3/X3d3dy5jeW50aGlh/dWd3dS5jb21fKERl/c2t0b3AlMjBTY3Jl/ZW5zaG90cykud2Vi/cA",
+    color: "from-zinc-800",
+  },
+  {
+    title: "Gemini",
+    description:
+      "Built using React.js, Tailwind CSS, and Framer Motion. This project replicates Gemini's clean UI with modern, responsive layout and smooth animations.",
     image:
       "https://imgs.search.brave.com/Qh7lfLT0N-rsuwWXZopK6vx17U8wL-OXm004T72f6LQ/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jZG4u/bW9zLmNtcy5mdXR1/cmVjZG4ubmV0L2dI/ZkJKNkZCSEtuTGJX/MzZoRUR2Z1YucG5n",
     color: "from-[#1f1f2f] via-[#2e2e40] to-[#0a0a1a]",
   },
-  {
-    title: "Ochi.Desgin ",
-    description:
-      "Ochi Design  with React.js, Framer Motion & Locomotive Scroll – featuring smooth animations and glassmorphic UI.",
-    image:
-      "https://imgs.search.brave.com/KvrSnedCEb1QoyYHghkNA4StgVYGA6Y9a2gnY0rRH74/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9hc3Nl/dHMuYXd3d2FyZHMu/Y29tL2F3YXJkcy9n/YWxsZXJ5LzIwMjIv/MDkvb2NoaS1pbnRl/cmlvci1pbWFnZTAz/LmpwZw",
-    color: "from-zinc-800 ",
-  },
-  {
-    title: "Portfolio",
-    description:
-      "Animated portfolio powered by Framer Motion, React js and Tailwind css,router dom.",
-    image:
-      "https://imgs.search.brave.com/jKHCO1oiGHsf4grsT4QBrD6U1R7HkT7TYH192AvOqg0/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWcu/ZnJlZXBpay5jb20v/ZnJlZS12ZWN0b3Iv/YmxhY2stcHVycGxl/LWRpc3BsYXktd2Vi/LXBhZ2UtdGhhdC1z/YXlzLWxnXzEyNTk2/NC0xNDYyLmpwZz9z/ZW10PWFpc19oeWJy/aWQmdz03NDA",
-    color: "from-black via-purple-800 to-fuchsia-700",
-  },
 ];
 
 const Projects = () => {
+  const [activeIndex, setActiveIndex] = useState(null);
+
   return (
     <section
-        id="projects"
-      className="min-h-screen w-full flex flex-col text-gray-400 items-center pt-[10vw] pb-14 px-6 sm:px-10 md:px-16 "
+      id="projects"
+      className="min-h-screen w-full flex flex-col text-gray-400 items-center pt-[7vw] pb-14 px-6 sm:px-10 md:px-16"
     >
       <motion.h2
         className="text-5xl font-extrabold mb-20 tracking-tight text-center"
@@ -72,20 +74,27 @@ const Projects = () => {
         Project Showcase
       </motion.h2>
 
-      <div className="relative w-full pt-6 overflow-hidden">
-        <motion.div
-          className="flex gap-10"
-          initial={{x:"0%"}}
-          animate={{ x: "-100%" }}
-          transition={{ repeat: Infinity, duration: 20, ease: "linear" }}
-        >
-          {[...projects, ...projects,...projects,...projects].map((project, index) => (
+      <div className="w-full flex flex-wrap justify-center gap-16">
+        {projects.map((project, index) => {
+          const isActive = activeIndex === index;
+
+          return (
             <motion.div
               key={index}
-              className={`min-w-[300px] sm:min-w-[400px] md:min-w-[480px] lg:min-w-[500px] rounded-3xl overflow-hidden bg-gradient-to-br ${project.color}`}
+              className={`max-w-[400px] sm:max-w-[450px] md:max-w-[550px] lg:max-w-[600px] rounded-3xl overflow-hidden bg-gradient-to-br ${project.color}`}
               variants={cardVariants}
+              animate={isActive ? "hover" : "initial"}
               whileHover="hover"
-              
+              onTouchStart={() => setActiveIndex(index)}
+              onTouchEnd={() => setActiveIndex(null)}
+               initial={{ opacity: 0, x: -100 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              transition={{
+                type: "spring",
+                stiffness: 100,
+                duration: 1.1,
+                delay: 0.3,
+              }}
             >
               <div className="relative overflow-hidden h-56 sm:h-64 md:h-72 lg:h-72 xl:h-72">
                 <img
@@ -93,7 +102,7 @@ const Projects = () => {
                   alt={project.title}
                   className="absolute inset-0 w-full h-full object-cover"
                 />
-                <div className="absolute  inset-0 bg-black/40 flex items-end p-4">
+                <div className="absolute inset-0 bg-black/40 flex items-end p-4">
                   <h3 className="text-2xl font-bold text-white drop-shadow-xl">
                     {project.title}
                   </h3>
@@ -105,8 +114,8 @@ const Projects = () => {
                 </p>
               </div>
             </motion.div>
-          ))}
-        </motion.div>
+          );
+        })}
       </div>
     </section>
   );

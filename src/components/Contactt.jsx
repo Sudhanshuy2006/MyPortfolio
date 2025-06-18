@@ -17,7 +17,7 @@ const ContactFooter = () => {
             stiffness: 100,
             duration: 1.1,
             delay: 0.3, }}
-            className="text-6xl font-extrabold ">
+            className="text-6xl text-zinc-400 font-extrabold ">
             Get in Touch
           </motion.h2>
          
@@ -32,17 +32,17 @@ const ContactFooter = () => {
                 href="mailto:your.email@example.com"
                 className=""
               >
-                domain@example.com
+                sudhanshuy213@gmail.com
               </a>
             </p>
             <p>
               <span className="font-semibold  text-zinc-400">Phone:</span>{" "}
               <a href="tel:+1234567890" className="">
-                +91 78293xxxx
+                +91 76830xxxx
               </a>
             </p>
             <p >
-              <span className="font-semibold  text-zinc-400 ">Location:</span> Your City, Country
+              <span className="font-semibold  text-zinc-400 ">Location:</span> uttar pradesh, India
             </p>
           </div>
         </div>
@@ -95,13 +95,13 @@ const ContactFooter = () => {
         <div className="mt-14 text-center text-zinc-500 text-sm select-none flex flex-col items-center gap-2">
       <p>© {new Date().getFullYear()} Sudhanshu Yadav. All rights reserved.</p>
       <div className="flex justify-center space-x-4 text-zinc-500 hover:text-purple-600 transition-colors duration-300">
-        <a href="https://twitter.com/yourprofile" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
+        <a href="https://x.com/SidYadav_2006?t=jgwxhBAHYmRUhioCMBugEw&s=09" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
           <FaTwitter size={20} />
         </a>
-        <a href="https://github.com/yourprofile" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+        <a href="https://github.com/Sudhanshuy2006" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
           <FiGithub size={20} />
         </a>
-        <a href="https://linkedin.com/in/yourprofile" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+        <a href="https://www.linkedin.com/help/linkedin/?trk=p_settings_helpcenter_globalnav_android" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
           <SlSocialLinkedin size={20} />
         </a>
       </div>

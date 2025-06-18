@@ -6,7 +6,7 @@ function Hero() {
  
    
   return (
-    <div className="text-center px-4 sm:px-6 lg:px-8 py-5 sm:py-7">
+    <div className="text-center px-4 sm:px-6 lg:px-6 ">
       <motion.h1
          initial={{ opacity: 0, x: -100 }}
         whileInView={{ opacity: 1, x: 0 }}
@@ -16,7 +16,7 @@ function Hero() {
           type: "spring",
           stiffness:100
          }}
-        className="text-5xl sm:text-5xl md:text-5xl py-10 lg:text-6xl font-extrabold "
+        className="text-5xl sm:text-5xl md:text-5xl pb-10 lg:text-6xl font-extrabold "
       >
         <span className="text-gray-400">
    Personal Profile

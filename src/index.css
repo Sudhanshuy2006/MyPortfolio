@@ -12,7 +12,7 @@ body {
   font-family: Arial, Helvetica, sans-serif;
 
   /* gradient background */
-  background: linear-gradient(to right, black, #1d0132, black); /* #4c1d95 = purple-900 ka hex */
+background: linear-gradient(120deg, #0a0a0a,#13023b, #0d0227,#0f0427, #000000);
 }
 html {
   scroll-behavior: smooth;

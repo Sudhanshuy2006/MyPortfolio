@@ -20,6 +20,7 @@ function Header() {
 
   return (
     <header className="w-full absolute z-50  transition-all  duration-300 ">
+      
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16 md:h-20">
         {/* Logo name */}
         <motion.div
@@ -36,7 +37,7 @@ function Header() {
           <div
             className="
     h-10 w-10 rounded-xl
-    bg-gradient-to-br from-zinc-900 to-purple-900/50
+    bg-gradient-to-br from-zinc-900 to-indigo-900/50
     text-white text-xl font-bold
     flex items-center justify-center mr-3
     shadow-none
@@ -44,14 +45,14 @@ function Header() {
     relative overflow-hidden
     hover:scale-110
     hover:shadow-[0_0_20px_rgba(139,92,246,0.4),inset_1px_1px_4px_rgba(255,255,255,0.1)]
-    hover:bg-gradient-to-br hover:from-zinc-900 hover:to-violet-900/50
+    hover:bg-gradient-to-br hover:from-zinc-900/50 hover:to-indigo-900/50
   ">
             S
           </div>
           <span
             className="
     text-xl sm:text-1xl md:text-1xl font-extrabold
-     text-zinc-200 
+     text-zinc-300 
     bg-clip-text text-transparent
     bg-[length:250%_250%]
     animate-[gradientMove_6s_linear_infinite]
@@ -84,11 +85,11 @@ function Header() {
         delay: 0.7 + index * 0.2,
       }}
       key={item.name}
-      className="relative text-gray-800 uppercase text-md tracking-tighter dark:text-gray-100 hover:text-violet-300 font-medium transition-colors duration-300 group"
+      className="relative text-gray-800 uppercase text-md tracking-tighter dark:text-gray-100 hover:text-indigo-800 font-medium transition-colors duration-300 group"
       href={item.link}
     >
       {item.name}
-      <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-violet-500 group-hover:w-full transition-all duration-300"></span>
+      <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-indigo-600 group-hover:w-full transition-all duration-300"></span>
     </motion.a>
   ))}
 </nav>
@@ -109,11 +110,11 @@ function Header() {
             className=" px-5 py-2.5 rounded-xl
     bg-gradient-to-r to-purple-800
     text-white font-semibold uppercase tracking-wide
-    border border-purple-900
+    border border-indigo-900
     shadow-md shadow-violet-900/40
     transition-all duration-500 ease-in-out
     hover:from-black hover:to-violet-900/50
-    hover:shadow-xl hover:shadow-purple-900/50
+    hover:shadow-xl hover:shadow-indigo-900/50
     hover:scale-105
     relative overflow-hidden group
   "
@@ -173,35 +174,42 @@ function Header() {
           }}
         ></div>
 
-        <nav className="relative flex flex-col space-y-8 z-10">
-          {["Home", "About", "Projects", "Experience", "Contact"].map(
-            (item) => (
-              <motion.a
-                key={item}
-                onClick={menu}
-                href="#"
-                initial={{ x: -20, opacity: 0 }}
-                animate={{ x: 0, opacity: 1 }}
-                transition={{ duration: 0.4, ease: "easeOut" }}
-                className="text-2xl font-semibold tracking-wide
-          text-violet-300 border-b border-violet-400 border-opacity-40
-          hover:text-indigo-400 hover:border-indigo-400
-          transition duration-200 pb-1"
-                style={{
-                  borderBottomWidth: "1.5px",
-                  textShadow: "0 0 8px rgba(147,112,219,0.7)",
-                }}
-                whileHover={{
-                  scale: 1.1,
-                  textShadow: "0 0 14px rgba(138,43,226,1)",
-                  transition: { duration: 0, ease: "easeInOut" },
-                }}
-              >
-                {item}
-              </motion.a>
-            )
-          )}
-        </nav>
+     <nav className="relative flex flex-col space-y-8 z-10">
+  {[
+    { name: "Home", link: "#home" },
+    { name: "About", link: "#about" },
+    { name: "Skills", link: "#skills" },
+    { name: "Projects", link: "#projects" },
+    { name: "Contact", link: "#contact" },
+  ].map((item) => (
+    <motion.a
+      key={item.name}
+      // onClick={menu} // ✅ test by removing this
+      href={item.link}
+      initial={{ x: -20, opacity: 0 }}
+      animate={{ x: 0, opacity: 1 }}
+      transition={{ duration: 0.4, ease: "easeOut" }}
+      className="text-2xl font-semibold tracking-wide
+        text-violet-300 border-b border-violet-400 border-opacity-40
+        hover:text-indigo-400 hover:border-indigo-400
+        transition duration-200 pb-1"
+      style={{
+        borderBottomWidth: "1.5px",
+        textShadow: "0 0 8px rgba(147,112,219,0.7)",
+      }}
+      whileHover={{
+        scale: 1.1,
+        textShadow: "0 0 14px rgba(138,43,226,1)",
+        transition: { duration: 0, ease: "easeInOut" },
+      }}
+    >
+      {item.name}
+    </motion.a>
+  ))}
+</nav>
+
+
+
 
         <style>{`
     @keyframes twinkle {
