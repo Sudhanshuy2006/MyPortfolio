@@ -7,8 +7,8 @@ function Mainn() {
   return (
     <section
       className="min-h-screen flex flex-col-reverse xl:flex-row items-center justify-center
-      lg:px-20 px-20 relative overflow-hidden
-      before:blur-md before:opacity-40 before:pointer-events-none"
+  px-4 sm:px-8 md:px-12 lg:px-20 relative overflow-hidden
+  before:blur-md before:opacity-40 before:pointer-events-none"
     >
       {/* Left Section */}
       <div className="w-full xl:w-1/2 flex flex-col justify-center font-poppins z-40 py-10 sm:py-16 xl:py-0">
@@ -67,13 +67,13 @@ function Mainn() {
               transition={{ duration: 0.9, ease: [0.87, 0, 0.13, 1] }} className="mt-2">
             <motion.a
            
-              href="/resume.pdf"
+              href="/public/Sudhanshu-Yadav-Resume-(2006).pdf"
               download
               className="inline-block px-6 py-3 bg-gradient-to-r from-zinc-700 to-indigo-900/50 
         text-zinc-300 text-sm sm:text-base md:text-lg font-semibold rounded-xl shadow-md 
         hover:scale-105 transition-transform duration-300 ease-in-out"
             >
-              Download Resume
+              View Resume
             </motion.a>
           </motion.div>
         </div>
