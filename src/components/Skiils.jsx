@@ -27,8 +27,8 @@ const Skills = () => {
     const y = e.clientY - rect.top;
     const centerX = rect.width / 2;
     const centerY = rect.height / 2;
-    const rotateX = ((y - centerY) / centerY) * 35;
-    const rotateY = ((x - centerX) / centerX) * -35;
+    const rotateX = ((y - centerY) / centerY) * 55;
+    const rotateY = ((x - centerX) / centerX) * -55;
     card.style.transform = `rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale(1.07)`;
   };
 
@@ -56,14 +56,14 @@ const Skills = () => {
         My Skills
       </motion.h2>
 
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-20 w-full max-w-5xl">
+      <div className="grid grid-cols-1  sm:grid-cols-2 lg:grid-cols-3 gap-20  w-full max-w-5xl">
         {skills.map((skill, i) => {
           const cardRef = useRef(null);
           return (
             <motion.div
               key={skill.name}
               ref={cardRef}
-              className="rounded-3xl px-4 py-6 flex flex-col items-center text-white shadow-lg backdrop-blur-md border border-transparent hover:shadow-violet-900/50 "
+              className="rounded-2xl px-5 py-9 flex bg-gradient-to-r from-zinc-900 to-indigo-900/50 flex-col items-center text-white shadow-xl backdrop-blur-md border border-transparent hover:shadow-violet-900/50 "
               initial={{ opacity: 0, x: -100 }}
               whileInView={{ opacity: 1, x: 0 }}
               transition={{ type: 'spring', stiffness: 100, delay: 0.3, duration: 1.1 }}
@@ -71,7 +71,7 @@ const Skills = () => {
               onMouseLeave={() => handleMouseLeave(cardRef)}
               style={{ transformStyle: 'preserve-3d', willChange: 'transform' }}
             >
-              <div className="text-6xl mb-4 group cursor-pointer relative transition-transform duration-300">
+              <div className="text-6xl mb-8 group cursor-pointer relative transition-transform duration-300">
                 <div className="group-hover:rotate-[360deg] group-hover:scale-110 transition-transform duration-300">
                   {skill.icon}
                 </div>

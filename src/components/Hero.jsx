@@ -32,7 +32,7 @@ function Hero() {
           type: "spring",
           stiffness:100
          }}
-        className="  backdrop-blur-sm  border-violet-900/40 shadow-2xl rounded-xl mx-auto p-5 sm:p-6 md:p-8 max-w-[90%] sm:max-w-3xl lg:max-w-2xl text-left  shadow-violet-800/50"
+        className="  backdrop-blur-sm  border-violet-900/40 shadow-xl rounded-xl mx-auto p-5 sm:p-6 md:p-8 max-w-[90%] sm:max-w-3xl lg:max-w-2xl text-left  shadow-violet-900/50"
       >
         <p className="text-sm sm:text-base md:text-lg text-zinc-400  font-medium leading-relaxed">
           Hi, I'm <span className="text-violet-500  font-semibold">Sudhanshu Yadav</span>, a dedicated and creative{" "}

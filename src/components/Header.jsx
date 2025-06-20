@@ -184,7 +184,7 @@ function Header() {
   ].map((item) => (
     <motion.a
       key={item.name}
-      // onClick={menu} // ✅ test by removing this
+      // onClick={menu} 
       href={item.link}
       initial={{ x: -20, opacity: 0 }}
       animate={{ x: 0, opacity: 1 }}
@@ -224,7 +224,7 @@ function Header() {
             menu();
             openContactform();
           }}
-          className="mt-6 w-full px-5 py-3 rounded-xl bg-gradient-to-r from-violet-700 to-violet-500 text-white text-lg font-semibold tracking-wide shadow-lg hover:shadow-xl hover:from-violet-800 hover:to-violet-600 transition-all duration-300 ease-in-out"
+          className="mt-6 w-full px-5 py-3 rounded-xl bg-gradient-to-r from-violet-900 to-violet-900 text-white text-lg font-semibold tracking-wide shadow-lg hover:shadow-xl hover:from-violet-800 hover:to-violet-800 transition-all duration-300 ease-in-out"
         >
           Contact Me
         </button>
@@ -286,7 +286,7 @@ function Header() {
                   <input
                     type="text"
                     id="name"
-                    placeholder="Alex den"
+                    placeholder="your name"
                     className="w-full px-4 py-3 bg-white/10 border border-white/20 rounded-xl focus:outline-none focus:ring-2 focus:ring-violet-500 text-white placeholder-gray-400 transition-all duration-200 hover:shadow-md hover:shadow-violet-500/20"
                   />
                 </div>
@@ -323,9 +323,9 @@ function Header() {
                 <motion.button
                   whileHover={{ scale: 1.02 }}
                   whileTap={{ scale: 0.96 }}
-                  className="w-full py-3 rounded-xl bg-gradient-to-br from-violet-600 via-purple-600 to-fuchsia-600 hover:from-violet-700 hover:to-fuchsia-700 text-white font-semibold shadow-xl hover:shadow-fuchsia-500/30 transition-all duration-300 tracking-wide"
+                  className="w-full py-3 rounded-xl bg-gradient-to-br from-violet-800 via-purple-800 to-fuchsia-800 hover:from-violet-900 hover:to-fuchsia-900 text-white font-semibold shadow-xl hover:shadow-fuchsia-900/30 transition-all duration-300 tracking-wide"
                 >
-                  🚀 Send Message
+                  Send Message
                 </motion.button>
               </form>
             </motion.div>

@@ -21,7 +21,7 @@ function Mainn() {
               ease: [0.87, 0, 0.13, 1],
             }}
             className="text-5xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold leading-tighter tracking-tight  
-            bg-gradient-to-r from-indigo-500 via-indigo-700 bg-clip-text text-transparent animate-glow
+            bg-gradient-to-r from-indigo-600 via-indigo-700 bg-clip-text text-transparent animate-glow
             drop-shadow-[0_0_5px_rgba(13,87,25,0.6)]"
           >
             Hello
@@ -35,7 +35,7 @@ function Mainn() {
               ease: [0.87, 0, 0.13, 1],
             }}
             className="block text-5xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold leading-tighter tracking-tight mt-1 
-              bg-gradient-to-r from-zinc-400 via-zinc-600 to-zinc-800
+              bg-gradient-to-r from-zinc-400 via-zinc-500 to-zinc-800
               bg-clip-text text-transparent
               drop-shadow-[0_1px_2px_rgba(0,0,0,0.3),0_1px_3px_rgba(75,0,130,0.5)]
               transition-shadow duration-300 ease-in-out
@@ -54,7 +54,7 @@ function Mainn() {
             }}
             className="text-md sm:text-base md:text-xl text-zinc-400 font-sans leading-1 tracking-tighter  max-w-xl mt-2"
           >
-            I craft <span className="text-indigo-700 font-semibold">high-performance</span> websites and web apps with 
+            I craft <span className="text-indigo-600 font-semibold">high-performance</span> websites and web apps with 
   <span className="text-zinc-500 font-semibold"> clean</span>, 
   <span className="text-zinc-500 font-semibold"> maintainable</span> code. Through 
   <span className="text-zinc-500 font-semibold"> precise execution</span> and 
@@ -69,9 +69,9 @@ function Mainn() {
            
               href="/public/Sudhanshu-Yadav-Resume-(2006).pdf"
               download
-              className="inline-block px-6 py-3 bg-gradient-to-r from-zinc-700 to-indigo-900/50 
-        text-zinc-300 text-sm sm:text-base md:text-lg font-semibold rounded-xl shadow-md 
-        hover:scale-105 transition-transform duration-300 ease-in-out"
+              className="inline-block px-6 py-3 bg-gradient-to-r from-zinc-900 to-indigo-900/50 
+        text-zinc-300 text-sm sm:text-base md:text-lg font-semibold rounded-xl shadow-lg
+        hover:scale-110 hover:shadow-violet-900/50 ring-indigo-900 ring-1 transition-transform duration-300 ease-in-out"
             >
               View Resume
             </motion.a>
